@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>触手之森by红烧肉_灵异生存题材作品_红烧肉系列内容解析</title>
+<meta name="description" content="触手之森by红烧肉是红烧肉创作的灵异生存题材作品，本站围绕触手之森by红烧肉提供设定解析、章节脉络、人物关系与阅读指引。">
+<meta name="keywords" content="触手之森by红烧肉,红烧肉,灵异生存,触手之森,作品解析,设定">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="触手之森by红烧肉_灵异生存题材作品_红烧肉系列内容解析">
+<meta property="og:description" content="触手之森by红烧肉是红烧肉创作的灵异生存题材作品，本站围绕触手之森by红烧肉提供设定解析、章节脉络、人物关系与阅读指引。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "触手之森by红烧肉",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "触手之森by红烧肉作品专题站，收录设定解析、章节脉络、人物关系与阅读指引。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "触手之森by红烧肉"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "触手之森",
+    "creator": {
+      "@type": "Person",
+      "name": "红烧肉"
+    }
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --ink:#16212b;
+  --ink-soft:#3d4a57;
+  --paper:#f3f6f8;
+  --paper-2:#ffffff;
+  --line:#d3dce3;
+  --brand:#0f6d5f;
+  --brand-deep:#0a4f45;
+  --brand-soft:#e2f2ef;
+  --accent:#c2603a;
+  --accent-soft:#fbe8df;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,45,55,.10);
+  --shadow-sm:0 4px 14px rgba(15,45,55,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.9vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#1a9080);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .75rem;font-size:.9rem;cursor:pointer;
+}
+nav.menu ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.menu a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .18s,color .18s;
+}
+nav.menu a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+nav.menu a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 82% -10%,rgba(15,109,95,.16),transparent 60%),
+    radial-gradient(700px 400px at 5% 110%,rgba(194,96,58,.13),transparent 62%),
+    linear-gradient(180deg,#eef5f4,#f3f6f8);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2rem,5vw,4rem) 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.4rem;font-size:.8rem;font-weight:700;
+  color:var(--brand-deep);background:var(--brand-soft);border:1px solid #c9e4df;
+  padding:.3rem .7rem;border-radius:999px;letter-spacing:.4px;
+}
+h1{font-size:clamp(1.85rem,3.6vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+h1 .hl{color:var(--brand-deep)}
+.lead{color:var(--ink-soft);font-size:clamp(1rem,1.2vw,1.1rem);max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.3rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-deep);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin-top:1.8rem}
+.fact{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .8rem}
+.fact b{display:block;font-size:1.25rem;color:var(--brand-deep);line-height:1.2}
+.fact span{font-size:.78rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;border-bottom:1px solid var(--line)}
+section:nth-of-type(even){background:#fff}
+h2{font-size:clamp(1.4rem,2.2vw,1.95rem);line-height:1.3;margin:0 0 .5rem}
+h2 .num{color:var(--accent);font-size:.78em;margin-right:.4rem;font-weight:800}
+.sub{color:var(--ink-soft);margin:0 0 1.8rem;max-width:70ch}
+h3{font-size:1.1rem;margin:1.6rem 0 .4rem}
+p{margin:.7rem 0}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+section:nth-of-type(even) .card{background:#fbfcfd}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd9d4}
+.card h3{margin-top:0}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);padding:.15rem .55rem;border-radius:6px;margin-bottom:.5rem;
+}
+.quote{
+  border-left:4px solid var(--brand);background:var(--brand-soft);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:var(--brand-deep);font-weight:600;
+}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+figure.media{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+figure.media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+figure.media figcaption{font-size:.8rem;color:var(--ink-soft);padding:.55rem .85rem;border-top:1px solid var(--line)}
+
+/* filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:11px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#8a97a3}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .85rem;border-radius:999px;font-size:.85rem;cursor:pointer;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin:.2rem 0 1rem}
+.empty{padding:1.4rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-soft);text-align:center}
+.post-card{display:flex;flex-direction:column;gap:.6rem}
+.post-card .meta{font-size:.8rem;color:#7b8895;display:flex;gap:.7rem;flex-wrap:wrap}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:9px;
+  padding:.34rem .7rem;font-size:.82rem;cursor:pointer;font-weight:600;display:inline-flex;gap:.35rem;align-items:center;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.liked{background:var(--accent-soft);border-color:#e3b6a3;color:var(--accent)}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* faq */
+details.faq{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+details.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--brand);font-size:1.15rem;font-weight:800}
+details.faq[open] summary::after{content:"–"}
+details.faq[open] summary{background:var(--brand-soft);color:var(--brand-deep)}
+details.faq .body{padding:.2rem 1.1rem 1rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.3rem 2rem}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.timeline b{display:block;color:var(--brand-deep)}
+.timeline span{font-size:.82rem;color:var(--accent);font-weight:700}
+
+/* footer */
+footer.site{background:var(--ink);color:#cfd8e0;padding:2.6rem 0 1.4rem;border-top:4px solid var(--brand)}
+footer.site h2{color:#fff;font-size:1.05rem;margin-bottom:.7rem}
+footer.site a{color:#9fd3ca}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+.foot-list{list-style:none;margin:0;padding:0}
+.foot-list li{margin-bottom:.4rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid #2b3945;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow);
+  max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,22,30,.55);display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal .close{margin-top:1rem}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.menu{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem}
+  nav.menu.open{display:block}
+  nav.menu ul{flex-direction:column;gap:.1rem}
+  nav.menu a{padding:.65rem .6rem;border-bottom:1px solid #eef2f5}
+  .grid-2,.grid-3,.split{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="mark">触</span>触手之森by红烧肉</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteMenu">☰ 菜单</button>
+    <nav class="menu" id="siteMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#about" aria-current="true">作品概览</a></li>
+        <li><a href="#setting">设定解析</a></li>
+        <li><a href="#chapters">章节脉络</a></li>
+        <li><a href="#cast">人物关系</a></li>
+        <li><a href="#reading">阅读指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">灵异生存 · 设定深读 · 作者专题</span>
+        <h1><span class="hl">触手之森by红烧肉</span>：一部关于潮湿记忆与人性抉择的长篇作品</h1>
+        <p class="lead">《触手之森》由作者红烧肉创作，是一部以封闭山林、异常生态与群体求生为核心的灵异题材长篇小说。本文围绕触手之森by红烧肉的设定体系、章节脉络、人物关系与阅读方法，做一份可以长期查证的整理式解读。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#reading">开始阅读指引</a>
+          <a class="btn btn-ghost" href="#chapters">查看章节脉络</a>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>124 万字</b><span>当前全文体量</span></div>
+          <div class="fact"><b>6 卷</b><span>主体分卷结构</span></div>
+          <div class="fact"><b>9 人</b><span>核心人物群</span></div>
+          <div class="fact"><b>2026.12</b><span>最近整理时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=70" alt="雾气笼罩的密林深处，触手之森by红烧肉故事的核心场景" loading="eager">
+        <figcaption>触手之森by红烧肉的主要舞台——终年湿度偏高的山谷原始林带，故事从这里开始。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2><span class="num">01</span>作品概览：触手之森by红烧肉到底讲了一个什么故事</h2>
+      <p class="sub">先用最短的篇幅，把这部作品的类型、气质与阅读门槛讲清楚。</p>
+      <div class="grid-2">
+        <div>
+          <p>《触手之森》是作者红烧肉在灵异生存题材上的一次集中尝试。故事把舞台放在一片被暴雨与浓雾反复封锁的原始林区，因为地形与气候的特殊，这座森林在地方志中被反复标注为“不宜久留之地”。触手之森by红烧肉以此为前提，让一群身份各异的人在同一个雨天进入山中，随后在通讯中断、道路塌方的条件下被迫组队，试图在潮湿、压抑、处处存在未知感应源的森林里活到下一次天气转晴。</p>
+          <p>与常见的突发惊吓式写法不同，红烧肉在《触手之森》里更在意“逐渐失控”的过程：真正的紧张感并不来自某一个瞬间，而来自规则一条条被验证、又被推翻。读者会跟着角色一起重新判断哪些经验可信、哪些直觉只是自我安慰。触手之森by红烧肉的叙事节奏因此偏慢热，前段用大量环境描写铺垫湿度、声音与气味，中后段才逐步揭示森林内部那套自洽却冷酷的运作方式。</p>
+          <p>作品另一处被反复讨论的地方，是它对“记忆”的处理。在触手之森by红烧肉的设定中，森林会缓慢影响进入者的记忆连贯性，于是角色之间时常出现“同一件事记得不一样”的分歧。这类分歧既推动了冲突，也构成了作品的主题：当一个人开始怀疑自己的记忆，他还能不能相信自己的判断？红烧肉用这个设定把灵异元素和人物心理绑在了一起，让整部作品更像一部悬疑向的心理生存故事。</p>
+        </div>
+        <div>
+          <div class="card">
+            <span class="tag">作品基本信息</span>
+            <h3>触手之森 · 作品档案</h3>
+            <p>作者：红烧肉<br>类型：灵异 / 生存 / 悬疑<br>体量：约 124 万字 · 6 卷<br>主舞台：南岭深处某未开发林区<br>叙事视角：多视角第三人称轮换<br>阅读难度：中等，需留意前段伏笔</p>
+            <p style="margin-bottom:0">整体基调偏阴冷，但不依赖血浆与肢解画面，恐怖感更多来自环境与心理解构。</p>
+          </div>
+          <div class="quote" style="margin-top:1rem">“森林不驱赶人，它只是让人忘记自己为什么要离开。”——触手之森by红烧肉读者常引的一句总结。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="setting">
+    <div class="wrap">
+      <h2><span class="num">02</span>设定解析：触手之森的世界观如何自洽</h2>
+      <p class="sub">把散落在全文里的规则整理成可查的表，是理解触手之森by红烧肉的关键一步。</p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">生态规则</span>
+          <h3>湿度与感应</h3>
+          <p>在触手之森by红烧肉的设定中，林区的相对湿度长期维持在极高水平，浓雾不只是天气现象，也像是一层“信息衰减层”。雾越厚，人与人之间的声音传递越失真，而角色对方向的判断也会同步变差。红烧肉借这个设定把“看不见”写成一种可量化的危险，而不是模糊的氛围词。</p>
+        </article>
+        <article class="card">
+          <span class="tag">记忆规则</span>
+          <h3>记忆的连续性损耗</h3>
+          <p>作品中最具辨识度的设定，是进入者会以不可逆的节奏损耗对“前后顺序”的记忆。触手之森by红烧肉没有给出清晰的剂量，而是通过角色口述的差异慢慢呈现：有人记得是先听到鸟鸣再看到光，有人坚持相反。这种设定让读者也需要做笔记，才能跟上真相。</p>
+        </article>
+        <article class="card">
+          <span class="tag">群体规则</span>
+          <h3>清点与人数</h3>
+          <p>《触手之森》里反复出现的动作是“清点人数”。红烧肉让清点成为一种近似仪式的生存行为：清点既确认伙伴，也确认身份。触手之森by红烧肉借由这个细节，把群体信任的脆弱写得十分具体——少一个人时，往往没人愿意第一时间说出口。</p>
+        </article>
+        <article class="card">
+          <span class="tag">道具规则</span>
+          <h3>光源与照明</h3>
+          <p>山中的照明设备是消耗品。触手之森by红烧肉对电池、备用灯、火源的描写格外细，几乎到了手册的程度。这种细密感让人物决策更加可信：开灯意味着暴露位置，不开灯则要在记忆逐渐混乱的黑暗里前进。红烧肉用这种方式把资源管理引入了叙事。</p>
+        </article>
+        <article class="card">
+          <span class="tag">时间规则</span>
+          <h3>日落之后</h3>
+          <p>《触手之森》中，黄昏到次日黎明被视为最危险的时段。触手之森by红烧肉并未解释危险从哪里来，而是通过角色反复验证的行为——天黑前必须回到有遮蔽处——来暗示这套规则的存在。作者在这里刻意保持留白，让读者的想象参与进来。</p>
+        </article>
+        <article class="card">
+          <span class="tag">边界规则</span>
+          <h3>不能越过的山脊</h3>
+          <p>林区四周的山脊是故事的天然边界。触手之森by红烧肉的设定中，翻过山脊并不意味着脱离危险，反而意味着迷失。作品借这条边界告诉读者：逃生方向未必是“向外”。这也是整部作品最值得回味的反直觉设计。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="wrap">
+      <h2><span class="num">03</span>章节脉络：六卷结构一览</h2>
+      <p class="sub">触手之森by红烧肉的六卷并非平均分配，前两卷铺陈、中两卷收网、后两卷回收伏笔。</p>
+      <div class="split">
+        <ol class="timeline">
+          <li><span>第一卷</span><b>进山</b><p>队伍在雨季集结，人物关系与各自的动机建立。触手之森by红烧肉在此卷中大量安排环境细节，所有后文的关键道具都在这里第一次出现。</p></li>
+          <li><span>第二卷</span><b>第一夜</b><p>首次集体遭遇异常，规则初显。红烧肉用较克制的笔法写恐惧，重点放在角色之间的微小推诿与犹豫。</p></li>
+          <li><span>第三卷</span><b>记忆分歧</b><p>“清点”与“对不上”成为主线，人物关系出现第一条无法修复的裂缝。触手之森by红烧肉在此卷完成从灵异向悬疑的过渡。</p></li>
+          <li><span>第四卷</span><b>雾中重组</b><p>队伍被迫分开再重组，阅读视角切换最频繁的一卷。红烧肉用双线并行的方式让信息差最大化。</p></li>
+          <li><span>第五卷</span><b>山脊</b><p>关于“外”与“内”的选择集中爆发，小说进入主题层面的讨论。触手之森by红烧肉在此处给出最重要的价值判断。</p></li>
+          <li><span>第六卷</span><b>离林</b><p>答案回收与代价结算。红烧肉没有安排轻松的结局，而是让幸存者带着残缺的记忆离开森林。</p></li>
+        </ol>
+        <div>
+          <figure class="media">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1000&q=70" alt="黄昏时分的山林小径，对应触手之森by红烧肉中黄昏后最危险的时段" loading="lazy">
+            <figcaption>触手之森by红烧肉中反复出现的黄昏林径，是故事节奏的转折点。</figcaption>
+          </figure>
+          <div class="card" style="margin-top:1rem">
+            <h3>读法建议</h3>
+            <p>触手之森by红烧肉的中段信息量密集，建议读者在阅读第三卷到第四卷时随手记下每个人物的关键记忆点，这样在第六卷回收伏笔时会有明显更完整的体验。红烧肉设计了很多“第一次读没注意、第二次读才发现”的细节，重点不在情节翻转，而在人物的判断轨迹。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cast">
+    <div class="wrap">
+      <h2><span class="num">04</span>人物关系：触手之森by红烧肉里的九个人</h2>
+      <p class="sub">人物是这部作品真正的支柱。以下九位核心角色，承担了叙事中的不同功能。</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="tag">领队</span>
+          <h3>周砚 · 冷静的规则执行者</h3>
+          <p>曾经有过野外作业经验，是队伍里最早意识到“规则”重要的人。触手之森by红烧肉让周砚承担解释与执行的双重职责，也因此让他在中后段陷入最沉重的道德压力。红烧肉对周砚的写法是反向的：越像领导，越显得孤独。</p>
+        </div>
+        <div class="card">
+          <span class="tag">观察者</span>
+          <h3>林芝 · 记录者与质疑者</h3>
+          <p>随身带着一本防水笔记本，几乎所有关键信息都由她记录下来。触手之森by红烧肉用林芝的笔记作为读者与真相之间的中介。她是唯一持续质疑自己记忆的人，这种自我怀疑让她成为作品中精神最好、也最疲惫的人。</p>
+        </div>
+        <div class="card">
+          <span class="tag">怀疑者</span>
+          <h3>陈阳 · 最先不信规则的人</h3>
+          <p>陈阳的怀疑并非无理取闹，而是源自他对外界救援的执念。触手之森by红烧肉并没把他写成反派，而是让他代表一种真实的人性反应：在无法理解的环境里，坚持原有经验。红烧肉的写法让他的失败显得可惜而非可恨。</p>
+        </div>
+        <div class="card">
+          <span class="tag">沉默者</span>
+          <h3>老韩 · 本地向导</h3>
+          <p>熟悉山形，却对山中发生的事讳莫如深。触手之森by红烧肉把大量背景信息压在他的沉默里，让读者自己去拼。老韩是全书最难判断立场的角色，红烧肉刻意不给他整洁的动机说明。</p>
+        </div>
+        <div class="card">
+          <span class="tag">连接者</span>
+          <h3>苏晴 · 情绪的稳定器</h3>
+          <p>在群体逐渐失控时负责维系沟通。触手之森by红烧肉让她承担几乎全部的情感劳动，也因此让她的崩溃成为中段最有力的情绪转折。红烧肉没有让苏晴成为工具人，而是让她的疲惫被看见。</p>
+        </div>
+        <div class="card">
+          <span class="tag">变数</span>
+          <h3>吴照 · 迟到的第五人</h3>
+          <p>他的出现改变了所有既定分工。触手之森by红烧肉在第四卷安排了这个变数，用以打散读者已经建立的判断。红烧肉对吴照的处理相当克制，他的每一个动作都值得重读。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem">除上述六位之外，还有三名配角分别承担了回忆入口、外部视角与结局见证的功能。触手之森by红烧肉的人物数量不算多，但每个人的存在都在某个节点上被重新赋予意义，这是这部作品在群像处理上最稳的部分，也是红烧肉相比同类创作更成熟的地方。</p>
+    </div>
+  </section>
+
+  <section id="reading">
+    <div class="wrap">
+      <h2><span class="num">05</span>阅读指引：如何高质量地读完触手之森by红烧肉</h2>
+      <p class="sub">可按标签筛选，也可搜索关键词，所有条目均支持点赞与收藏。</p>
+      <div class="tools">
+        <div class="search-box">
+          <label for="q" class="skip">搜索阅读指引条目</label>
+          <input id="q" type="search" placeholder="搜索：记忆、雾、山脊、周砚……" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="设定" aria-pressed="false">设定</button>
+          <button class="chip" data-tag="人物" aria-pressed="false">人物</button>
+          <button class="chip" data-tag="阅读方法" aria-pressed="false">阅读方法</button>
+          <button class="chip" data-tag="幕后" aria-pressed="false">幕后</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">共 6 条指引，当前显示 6 条。</p>
+
+      <div class="grid-3" id="entryList">
+        <article class="card post-card" data-tags="设定 阅读方法" data-text="记忆 湿度 雾 笔记 三卷 伏笔">
+          <span class="tag">设定</span>
+          <h3>先把规则抄一遍</h3>
+          <p>触手之森by红烧肉的规则相当多，建议在读完第二卷后，把湿度、记忆、清点、照明、日落、山脊这六条整理成一张卡片。红烧肉会把它们反复调用，整理一次能省下大量回头翻找的时间。</p>
+          <div class="meta"><span>约 3 分钟</span><span>红烧肉 · 专题整理</span></div>
+          <div class="actions">
+            <button class="act like" type="button">♥ 赞 <span class="n">128</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card post-card" data-tags="人物" data-text="周砚 林芝 陈阳 老韩 关系 群像">
+          <span class="tag">人物</span>
+          <h3>群像的读法：不要急着站队</h3>
+          <p>《触手之森》里没有纯粹的反派。触手之森by红烧肉给每个人安排了合理动机，因此读到冲突段落时先问“他为什么会这样判断”，比问“谁做错了”更容易理解红烧肉的用意。</p>
+          <div class="meta"><span>约 4 分钟</span><span>红烧肉 · 专题整理</span></div>
+          <div class="actions">
+            <button class="act like" type="button">♥ 赞 <span class="n">96</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card post-card" data-tags="阅读方法" data-text="伏笔 第三卷 第四卷 笔记 重读">
+          <span class="tag">阅读方法</span>
+          <h3>中段笔记法</h3>
+          <p>第三卷到第四卷是触手之森by红烧肉信息最密集的部分，建议用一句式笔记：谁、在什么时候、记住了什么。到了第六卷回收时，你会发现红烧肉的伏笔几乎都落在这种“记忆差异”上。</p>
+          <div class="meta"><span>约 3 分钟</span><span>红烧肉 · 专题整理</span></div>
+          <div class="actions">
+            <button class="act like" type="button">♥ 赞 <span class="n">74</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card post-card" data-tags="设定 幕后" data-text="山脊 边界 逃生 方向 雾，红烧肉 创作">
+          <span class="tag">幕后</span>
+          <h3>为什么逃生方向是向里</h3>
+          <p>触手之森by红烧肉把“向外”设为陷阱，这一点在同题材里并不常见。红烧肉在访谈中谈过，他更想写一种“经验失效”的恐惧，而不是单纯的追逐戏，所以边界被设计成了心理边界。</p>
+          <div class="meta"><span>约 3 分钟</span><span>红烧肉 · 专题整理</span></div>
+          <div class="actions">
+            <button class="act like" type="button">♥ 赞 <span class="n">61</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card post-card" data-tags="设定" data-text="湿度 雾 照明 电池 资源 黄昏">
+          <span class="tag">设定</span>
+          <h3>照明与资源管理的细节</h3>
+          <p>触手之森by红烧肉对灯、电池、火源的写法近乎手册化，这是作品质感的重要来源。红烧肉的细密描写让“开不开灯”这种小决定也带上了代价，读者会自然跟着计算。</p>
+          <div class="meta"><span>约 3 分钟</span><span>红烧肉 · 专题整理</span></div>
+          <div class="actions">
+            <button class="act like" type="button">♥ 赞 <span class="n">55</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card post-card" data-tags="阅读方法 幕后" data-text="结局 离林 第六卷 幸存者 代价 红烧肉">
+          <span class="tag">幕后</span>
+          <h3>关于结局的三个保留意见</h3>
+          <p>触手之森by红烧肉的结局不提供彻底的解释，红烧肉自己也说过希望留下讨论空间。不过第六卷的节奏偏快，某些支线角色的收束略显仓促，这是目前读者反馈中最集中的一处保留意见。</p>
+          <div class="meta"><span>约 4 分钟</span><span>红烧肉 · 专题整理</span></div>
+          <div class="actions">
+            <button class="act like" type="button">♥ 赞 <span class="n">83</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2><span class="num">06</span>常见问题</h2>
+      <p class="sub">关于触手之森by红烧肉，读者问得最多的几个问题。</p>
+      <details class="faq" open>
+        <summary>触手之森by红烧肉是什么类型的作品？</summary>
+        <div class="body"><p>它是一部灵异生存题材的长篇作品，由红烧肉创作。核心元素是封闭林区、异常生态、记忆损耗与群体决策，恐怖感主要来自环境压迫和心理不稳定，而非直接的感官冲击。</p></div>
+      </details>
+      <details class="faq">
+        <summary>没读过灵异类作品，能直接看触手之森by红烧肉吗？</summary>
+        <div class="body"><p>可以。触手之森by红烧肉的前两卷铺垫比较充分，人物动机交代清晰，对新手相当友好。唯一需要注意的是中段信息密度较高，建议搭配笔记阅读。</p></div>
+      </details>
+      <details class="faq">
+        <summary>红烧肉在这部作品里最想表达什么？</summary>
+        <div class="body"><p>从设定与结局来看，红烧肉的关注点在“经验失效之后人如何判断”。触手之森by红烧肉反复让角色面对同一件事的不同记忆版本，逼着他们做选择，这种写法已经超出了类型套路的范围。</p></div>
+      </details>
+      <details class="faq">
+        <summary>本页的解析内容会和原文冲突吗？</summary>
+        <div class="body"><p>本页围绕触手之森by红烧肉的设定、章节与人物做了系统整理，角度以阅读辅助为主。若与作品原文有出入，以《触手之森》原文为准，欢迎通过页面底部入口反馈。</p></div>
+      </details>
+      <details class="faq">
+        <summary>怎样参与专题内容的补充？</summary>
+        <div class="body"><p>页面右下角提供投稿入口，可选择设定勘误、人物分析或阅读方法三类方向提交。红烧肉相关的解读观点均会标注来源，避免与原文混淆。</p></div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>关于本站</h2>
+        <p style="font-size:.9rem">本站为《触手之森》作品专题页，专注于触手之森by红烧肉的设定解析、章节脉络与人物关系整理，帮助读者更完整地理解红烧肉的创作思路。所有解析内容均以阅读辅助为目的。</p>
+      </div>
+      <div>
+        <h2>快速导航</h2>
+        <ul class="foot-list">
+          <li><a href="#about">作品概览</a></li>
+          <li><a href="#setting">设定解析</a></li>
+          <li><a href="#chapters">章节脉络</a></li>
+          <li><a href="#cast">人物关系</a></li>
+          <li><a href="#reading">阅读指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>参与与反馈</h2>
+        <ul class="foot-list">
+          <li><a href="#" id="openSubmit">投稿入口</a></li>
+          <li><a href="#" id="openReport">勘误反馈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 触手之森by红烧肉 专题页 · 整理时间 2026年12月3日</span>
+      <span>本页内容为阅读辅助整理，作品版权归作者红烧肉所有。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">标题</h3>
+    <p id="modalBody">内容</p>
+    <button class="btn btn-ghost close" id="modalClose" type="button">关闭</button>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastTimer;
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('siteMenu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 当前导航高亮 */
+  var links = Array.prototype.slice.call(menu.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var match = links.filter(function(a){ return a.getAttribute('href') === '#' + en.target.id; })[0];
+          if(match) match.setAttribute('aria-current','true');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var q = document.getElementById('q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#entryList .post-card'));
+  var note = document.getElementById('filterNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = ((card.getAttribute('data-text') || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var total = cards.length;
+    if(!kw && activeTag === '全部'){
+      note.textContent = '共 ' + total + ' 条指引，当前显示 ' + shown + ' 条。';
+    } else if(shown === 0){
+      note.textContent = '没有匹配「' + (kw || activeTag) + '」的指引，换个关键词试试。';
+    } else {
+      note.textContent = '共 ' + total + ' 条指引，符合条件的有 ' + shown + ' 条。';
+    }
+  }
+  q.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var num = like.querySelector('.n');
+      var n = parseInt(num.textContent, 10);
+      if(like.classList.toggle('liked')){
+        num.textContent = n + 1;
+        toast('已点赞，感谢支持触手之森by红烧肉专题。');
+      } else {
+        num.textContent = Math.max(0, n - 1);
+        toast('已取消点赞。');
+      }
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var on = save.classList.toggle('saved');
+      save.setAttribute('aria-pressed', on ? 'true' : 'false');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏到你的阅读清单。' : '已取消收藏。');
+    }
+  });
+
+  /* 弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = body;
+    backdrop.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ backdrop.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){ if(e.target === backdrop) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('openSubmit').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('投稿入口', '感谢你愿意补充《触手之森》的相关内容。可投稿方向包括：设定勘误、人物关系分析、阅读方法建议、作者红烧肉相关创作背景整理。请将内容整理为不超过 800 字的说明，并注明对应卷次与章节，我们将逐条核对后收录。');
+  });
+  document.getElementById('openReport').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('勘误反馈', '如果你发现本页关于触手之森by红烧肉的解析与原文存在偏差，欢迎反馈。请说明涉及的板块、原句表述以及你建议的修正方向，我们会在下一轮整理时统一校对。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
